@@ -1,0 +1,6 @@
+id = "007_dependency_order"
+title = "Deterministic build order with cycle reporting"
+difficulty = "medium"
+tags = ["graphs", "build-systems", "algorithms"]
+skills = ["topological sort", "determinism", "useful error messages"]
+timeout_seconds = 10

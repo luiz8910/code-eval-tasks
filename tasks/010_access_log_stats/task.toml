@@ -1,0 +1,6 @@
+id = "010_access_log_stats"
+title = "Per-endpoint latency and error stats from access logs"
+difficulty = "medium"
+tags = ["backend", "observability", "parsing"]
+skills = ["log parsing", "percentiles", "URL normalisation", "robustness to bad input"]
+timeout_seconds = 30

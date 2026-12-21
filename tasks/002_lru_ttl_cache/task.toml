@@ -1,0 +1,6 @@
+id = "002_lru_ttl_cache"
+title = "LRU cache with per-entry time to live"
+difficulty = "medium"
+tags = ["backend", "caching", "data-structures"]
+skills = ["ordered dicts", "eviction policy", "lazy expiry"]
+timeout_seconds = 30

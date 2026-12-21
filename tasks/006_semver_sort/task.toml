@@ -1,0 +1,6 @@
+id = "006_semver_sort"
+title = "Sort versions by Semantic Versioning 2.0.0 precedence"
+difficulty = "medium"
+tags = ["parsing", "sorting", "spec-compliance"]
+skills = ["spec reading", "custom comparison", "strict validation"]
+timeout_seconds = 30

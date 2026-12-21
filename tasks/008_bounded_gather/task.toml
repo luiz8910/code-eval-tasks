@@ -1,0 +1,6 @@
+id = "008_bounded_gather"
+title = "asyncio gather with a concurrency limit and fail-fast cancellation"
+difficulty = "hard"
+tags = ["backend", "asyncio", "concurrency"]
+skills = ["task lifecycle", "cancellation", "ordering guarantees"]
+timeout_seconds = 30

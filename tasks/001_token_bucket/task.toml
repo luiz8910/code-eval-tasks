@@ -1,0 +1,6 @@
+id = "001_token_bucket"
+title = "Token bucket rate limiter with an injectable clock"
+difficulty = "medium"
+tags = ["backend", "rate-limiting", "time"]
+skills = ["state machines", "floating point care", "input validation"]
+timeout_seconds = 30

@@ -1,0 +1,1078 @@
+{
+  "label": "sample submissions (one per result type)",
+  "generated_at": "2026-12-21T20:02:05+00:00",
+  "summary": {
+    "tasks": 10,
+    "solved": 4,
+    "pass_rate": 0.4,
+    "mean_test_score": 0.6765,
+    "by_difficulty": {
+      "easy": {
+        "tasks": 2,
+        "solved": 1
+      },
+      "medium": {
+        "tasks": 6,
+        "solved": 3
+      },
+      "hard": {
+        "tasks": 2,
+        "solved": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "task_id": "001_token_bucket",
+      "difficulty": "medium",
+      "status": "pass",
+      "passed": 16,
+      "total": 16,
+      "duration_seconds": 0.442,
+      "tests": [
+        {
+          "name": "test_starts_full",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_drains_then_rejects",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_partial_refill",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_refill_is_capped",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_rejected_request_consumes_nothing",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_cost_above_capacity_is_false_not_error",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_fractional_refills_accumulate",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_zero_refill_rate_never_refills",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_clock_going_backwards_adds_nothing",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_clock_backwards_does_not_remove_tokens",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_construction[0-1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_construction[-1-1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_construction[5--0.5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_cost[0]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_cost[-1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_uses_injected_clock_not_wall_time",
+          "status": "passed",
+          "message": ""
+        }
+      ],
+      "detail": "",
+      "score": 1.0
+    },
+    {
+      "task_id": "002_lru_ttl_cache",
+      "difficulty": "medium",
+      "status": "fail",
+      "passed": 18,
+      "total": 19,
+      "duration_seconds": 0.362,
+      "tests": [
+        {
+          "name": "test_get_and_default",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_stores_falsy_values",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_evicts_least_recently_used",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_get_refreshes_recency",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_contains_does_not_refresh_recency",
+          "status": "failed",
+          "message": "AssertionError: assert 'a' not in <solution.LRUCache object at 0x7fe853ce0510>"
+        },
+        {
+          "name": "test_updating_existing_key_never_evicts",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_update_refreshes_recency",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_ttl_boundary_is_inclusive",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_get_does_not_extend_ttl",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_set_restarts_ttl",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_len_skips_expired",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_expired_entries_are_dropped_before_live_ones",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_delete",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_no_ttl_never_expires",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_validation[kwargs0]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_validation[kwargs1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_validation[kwargs2]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_validation[kwargs3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_many_operations_stay_consistent",
+          "status": "passed",
+          "message": ""
+        }
+      ],
+      "detail": "",
+      "score": 0.9474
+    },
+    {
+      "task_id": "003_http_range_header",
+      "difficulty": "medium",
+      "status": "pass",
+      "passed": 40,
+      "total": 40,
+      "duration_seconds": 0.325,
+      "tests": [
+        {
+          "name": "test_valid_ranges[bytes=0-499-expected0]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=500-999-expected1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=500--expected2]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=-200-expected3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=0-0,-1-expected4]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=999-999-expected5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[BYTES=0-1-expected6]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=0-1 , 5-6-expected7]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=\\t0-1,\\t5-6-expected8]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=0-1, ,5-6,-expected9]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=900-100000-expected10]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=-5000-expected11]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_ranges[bytes=10-20,0-5,15-30-expected12]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_end_is_clamped_to_last_byte",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_unsatisfiable_specs_are_skipped_when_others_are_fine",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_nothing_satisfiable_raises[bytes=1000-]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_nothing_satisfiable_raises[bytes=1000-1001]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_nothing_satisfiable_raises[bytes=-0]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_nothing_satisfiable_raises[bytes=2000-,3000-4000]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_empty_file_is_never_satisfiable",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[items=0-5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes 0-5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes= , ]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=-]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=5-4]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=abc]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=+1-5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=1-+5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=1--5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=0-1,x-2]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=0-1,5-3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=0x10-20]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=1 2-3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=0-1\\n]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=\\xb2-5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[bytes=\\u0661-5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_headers_are_ignored[]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_beats_unsatisfiable",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_rangenotsatisfiable_is_an_exception_type",
+          "status": "passed",
+          "message": ""
+        }
+      ],
+      "detail": "",
+      "score": 1.0
+    },
+    {
+      "task_id": "004_retry_backoff",
+      "difficulty": "easy",
+      "status": "pass",
+      "passed": 11,
+      "total": 11,
+      "duration_seconds": 0.328,
+      "tests": [
+        {
+          "name": "test_returns_first_success_without_sleeping",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_retries_until_success",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_delay_is_capped",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_reraises_last_exception_object_and_no_trailing_sleep",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_non_matching_exception_propagates_immediately",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_base_exceptions_are_not_retried_by_default",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_subclasses_of_retry_on_are_retried",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_jitter_receives_the_computed_delay",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_single_attempt_never_sleeps",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_attempts_raise_before_calling[0]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_attempts_raise_before_calling[-2]",
+          "status": "passed",
+          "message": ""
+        }
+      ],
+      "detail": "",
+      "score": 1.0
+    },
+    {
+      "task_id": "005_invoice_totals",
+      "difficulty": "easy",
+      "status": "fail",
+      "passed": 23,
+      "total": 26,
+      "duration_seconds": 0.371,
+      "tests": [
+        {
+          "name": "test_simple_invoice",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_empty_invoice",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_line_rounding_is_half_up_not_bankers",
+          "status": "failed",
+          "message": "AssertionError: assert '0.12' == '0.13'"
+        },
+        {
+          "name": "test_no_float_drift",
+          "status": "failed",
+          "message": "AssertionError: assert '1.00' == '1.01'"
+        },
+        {
+          "name": "test_tax_rounded_once_on_subtotal",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_tax_half_up",
+          "status": "failed",
+          "message": "AssertionError: assert '0.12' == '0.13'"
+        },
+        {
+          "name": "test_discount",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_output_always_has_two_decimals",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_large_quantities_stay_exact",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad0]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad2]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad4]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad6]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad7]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad8]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad9]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad10]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad11]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_lines[bad12]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_tax_rate[-0.1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_tax_rate[x]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_tax_rate[0.1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_tax_rate[NaN]",
+          "status": "passed",
+          "message": ""
+        }
+      ],
+      "detail": "",
+      "score": 0.8846
+    },
+    {
+      "task_id": "006_semver_sort",
+      "difficulty": "medium",
+      "status": "pass",
+      "passed": 30,
+      "total": 30,
+      "duration_seconds": 0.325,
+      "tests": [
+        {
+          "name": "test_spec_example_chain_pairwise",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_spec_example_chain_sorted_from_shuffle",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_numeric_core_is_numeric_not_lexical",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_release_beats_prerelease",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_numeric_identifier_lower_than_alphanumeric",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_alphanumeric_uses_ascii_order",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_build_metadata_ignored",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_sort_is_stable_for_equal_precedence",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_equal_versions",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_large_numbers",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[v1.2.3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3.4]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[01.2.3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.02.3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.03]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3-01]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3-alpha..1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3-]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3+]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3+a..b]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3-alpha_1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3 ]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3\\n]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[ 1.2.3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[1.2.3-\\xe9]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[\\u0661.2.3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_versions[]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_sort_rejects_invalid_entries",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_valid_edge_forms",
+          "status": "passed",
+          "message": ""
+        }
+      ],
+      "detail": "",
+      "score": 1.0
+    },
+    {
+      "task_id": "007_dependency_order",
+      "difficulty": "medium",
+      "status": "timeout",
+      "passed": 0,
+      "total": 0,
+      "duration_seconds": 10.012,
+      "tests": [],
+      "detail": "exceeded 10s",
+      "score": 0.0
+    },
+    {
+      "task_id": "008_bounded_gather",
+      "difficulty": "hard",
+      "status": "error",
+      "passed": 0,
+      "total": 1,
+      "duration_seconds": 0.475,
+      "tests": [],
+      "detail": "ImportError: cannot import name 'gather_limited' from 'solution' (<sandbox>/solution.py)",
+      "score": 0.0
+    },
+    {
+      "task_id": "009_json_patch",
+      "difficulty": "hard",
+      "status": "fail",
+      "passed": 42,
+      "total": 45,
+      "duration_seconds": 0.434,
+      "tests": [
+        {
+          "name": "test_add_object_member",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_add_array_element",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_remove_array_element",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_move_array_element",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_add_nested_member_object",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_append_with_dash_and_index_equal_to_length",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_add_replaces_existing_member",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_replace_and_whole_document",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_copy_is_deep",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_move_to_same_path_is_noop",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_pointer_escapes",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_pointers[name]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_pointers[/m~2n]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_pointers[/bad~]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_pointers[/tags/01]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_pointers[/tags/-1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_pointers[/tags/1.0]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_empty_string_key",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_test_operation_json_equality[1-1.0-True]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_test_operation_json_equality[True-1-False]",
+          "status": "failed",
+          "message": "Failed: DID NOT RAISE PatchError"
+        },
+        {
+          "name": "test_test_operation_json_equality[0-False-False]",
+          "status": "failed",
+          "message": "Failed: DID NOT RAISE PatchError"
+        },
+        {
+          "name": "test_test_operation_json_equality[actual3-expected3-True]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_test_operation_json_equality[actual4-expected4-False]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_test_operation_json_equality[actual5-expected5-False]",
+          "status": "failed",
+          "message": "Failed: DID NOT RAISE PatchError"
+        },
+        {
+          "name": "test_test_operation_json_equality[None-None-True]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_test_operation_json_equality[1-1-False]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch0]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch1]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch2]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch3]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch4]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch5]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch6]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch7]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch8]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch9]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch10]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch11]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch12]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_invalid_operations_raise_patch_error[patch13]",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_patch_must_be_a_list",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_patch_error_is_value_error",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_input_is_never_mutated",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_failed_patch_is_atomic",
+          "status": "passed",
+          "message": ""
+        },
+        {
+          "name": "test_added_value_is_not_aliased",
+          "status": "passed",
+          "message": ""
+        }
+      ],
+      "detail": "",
+      "score": 0.9333
+    },
+    {
+      "task_id": "010_access_log_stats",
+      "difficulty": "medium",
+      "status": "missing",
+      "passed": 0,
+      "total": 0,
+      "duration_seconds": 0.0,
+      "tests": [],
+      "detail": "no file at examples/sample_run/submissions/010_access_log_stats/solution.py",
+      "score": 0.0
+    }
+  ]
+}

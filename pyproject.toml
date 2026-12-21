@@ -1,0 +1,9 @@
+[project]
+name = "code-eval-tasks"
+version = "0.1.0"
+description = "Small benchmark of backend coding tasks with hidden tests, rubrics and an evaluator for grading LLM-written code."
+requires-python = ">=3.11"
+dependencies = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

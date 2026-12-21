@@ -1,0 +1,6 @@
+id = "004_retry_backoff"
+title = "Retry with capped exponential backoff"
+difficulty = "easy"
+tags = ["backend", "resilience", "error-handling"]
+skills = ["exception handling", "dependency injection for testability"]
+timeout_seconds = 30

@@ -1,0 +1,6 @@
+id = "003_http_range_header"
+title = "Parse an HTTP Range header (RFC 9110)"
+difficulty = "medium"
+tags = ["backend", "http", "parsing"]
+skills = ["spec reading", "edge cases", "error signalling"]
+timeout_seconds = 30

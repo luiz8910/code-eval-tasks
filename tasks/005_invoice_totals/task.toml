@@ -1,0 +1,6 @@
+id = "005_invoice_totals"
+title = "Invoice totals with exact decimal money rounding"
+difficulty = "easy"
+tags = ["backend", "finance", "decimal"]
+skills = ["Decimal arithmetic", "rounding modes", "input validation"]
+timeout_seconds = 30

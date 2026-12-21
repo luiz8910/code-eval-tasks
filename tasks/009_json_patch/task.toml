@@ -1,0 +1,6 @@
+id = "009_json_patch"
+title = "Apply a JSON Patch (RFC 6902) without mutating the input"
+difficulty = "hard"
+tags = ["backend", "json", "spec-compliance", "api"]
+skills = ["JSON Pointer escaping", "immutability", "atomic updates", "type-strict equality"]
+timeout_seconds = 30
